@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Sitemap: https://branfi.com/sitemap.xml
+
+# Disallow admin and api routes if they exist in the future
+Disallow: /admin/
+Disallow: /api/ 

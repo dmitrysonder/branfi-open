@@ -1,0 +1,147 @@
+{
+  "simpleMode": "Plus simple",
+  "hero": {
+    "slogan": "L'IA lit pour vous",
+    "subtitle": "Flux d'infos intelligents d'Internet et surveillance",
+    "cta": "Commencer sur Telegram"
+  },
+  "testimonials": {
+    "title": "Avis",
+    "subtitle": "Ceux qui économisent du temps avec BranFi",
+    "quote1": "Plus de marque-pages non lus. BranFi lit, j'apprends.",
+    "author1": "Alex T.",
+    "role1": "Utilisateur",
+    "quote2": "M'aide à rester informé sans tout lire",
+    "author2": "Marie R.",
+    "role2": "Manager",
+    "quote3": "Comme avoir un assistant personnel qui lit tout pour vous",
+    "author3": "Dmitri K.",
+    "role3": "Entrepreneur"
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "subtitle": "Trois étapes",
+    "steps": {
+      "1": "Dites ce qui vous intéresse",
+      "2": "Choisissez les sources",
+      "3": "Recevez le contenu et les alertes"
+    },
+    "descriptions": {
+      "1": "Donnez des instructions à l'IA",
+      "2": "Nous suggérerons des recommandations, mais vous êtes libre d'ajouter ce que vous voulez",
+      "3": "Configurez les modes : sur demande, alertes, programmé"
+    }
+  },
+  "examples": {
+    "title": "Ce que BranFi peut faire",
+    "prompts": {
+      "1": "Suivre la startup de mon ex (purement pour l'analyse de marché, bien sûr)",
+      "2": "M'alerter quand Apple casse encore quelque chose",
+      "3": "Trouver les tweets où Elon Musk a besoin de dormir",
+      "4": "Suivre quand les devs quittent des projets énervés",
+      "5": "Attraper les crypto bros qui prédisent Bitcoin à un million (encore)",
+      "6": "Suivre les boîtes d'IA qui font semblant de ne pas être que des if-else",
+      "custom": "Des idées folles ? On écoute (notre IA a besoin de divertissement aussi)"
+    }
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "questions": {
+      "free": {
+        "q": "C'est gratuit ?",
+        "a": "Oui ! Mais on veut gagner de l'argent"
+      },
+      "subscription": {
+        "q": "Qu'y a-t-il en premium ?",
+        "a": "Des trucs cool : IA plus intelligente et rapide (comme un prof), limites étendues, recherche internet sur demande"
+      },
+      "streams": {
+        "q": "Je peux suivre différents sujets ?",
+        "a": "Bien sûr ! Créez différents flux pour différents sujets. Comme un trouble de la personnalité multiple, mais pour les news."
+      },
+      "customization": {
+        "q": "C'est personnalisable ?",
+        "a": "Carrément ! Choisissez entre 'trop long, pas lu' et 'raconte-moi tout, même la couleur de leurs chaussettes'."
+      },
+      "time": {
+        "q": "Quand arrivent les mises à jour ?",
+        "a": "C'est vous le boss ! Choisissez : instantané, sur demande, ou programmé."
+      },
+      "sources": {
+        "q": "D'où viennent les infos ?",
+        "a": "De partout où il y a de l'info publique : sites web, flux RSS, news, Telegram, Reddit, GitHub - en gros, on est comme des stalkers légaux d'internet !"
+      },
+      "language": {
+        "q": "Dans quelle langue est livré le contenu ?",
+        "a": "BranFi traduit automatiquement tout dans la langue de vos instructions !"
+      }
+    }
+  },
+  "comparison": {
+    "title": "Gratuit vs Premium",
+    "trial": "🎁 Obtenez 3 jours de fonctionnalités premium gratuitement",
+    "features": {
+      "streams": {
+        "name": "Flux",
+        "free": "1",
+        "premium": "20"
+      },
+      "sources": {
+        "name": "Sources",
+        "free": "5",
+        "premium": "100"
+      },
+      "rss": {
+        "name": "RSS",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "rsshub": {
+        "name": "RSSHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "github": {
+        "name": "GitHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "reddit": {
+        "name": "Reddit",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "twitter": {
+        "name": "Twitter",
+        "free": "—",
+        "premium": "Bientôt"
+      },
+      "analysis": {
+        "name": "IA",
+        "free": "Modèle local",
+        "premium": "IA de pointe"
+      },
+      "price": {
+        "name": "Prix",
+        "free": "Gratuit",
+        "premium": "12$"
+      }
+    }
+  },
+  "footer": {
+    "madeWith": "Fait avec l'humour de l'IA et",
+    "links": {
+      "telegram": "Notre bot",
+      "github": "Code",
+      "privacy": "Trucs sérieux sur la vie privée",
+      "disclaimer": "Trucs légaux",
+      "terms": "Conditions",
+      "contact": "Contact"
+    }
+  },
+  "seo": {
+    "defaultTitle": "BranFi - L'IA lit pour vous",
+    "defaultDescription": "L'IA lit le contenu et vous montre ce qui compte",
+    "defaultKeywords": "lecteur IA, actualités, filtre info, bot telegram, assistant"
+  }
+} 

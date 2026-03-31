@@ -1,0 +1,341 @@
+{
+  "simpleMode": "Đơn giản hơn",
+  "hero": {
+    "slogan": "Luồng thông tin thông minh",
+    "subtitle": "Lọc nhiễu thông tin với AI. BranFi thu thập, lọc và phân tích nội dung dựa trên prompt tùy chỉnh và nguồn có thể cấu hình của bạn",
+    "cta": "Bắt đầu trên Telegram"
+  },
+  "testimonials": {
+    "title": "Người dùng nói gì",
+    "subtitle": "Tham gia cùng hàng nghìn chuyên gia tin tưởng BranFi cho nhu cầu thông tin của họ",
+    "quote1": "BranFi đã hoàn toàn thay đổi cách tôi theo dõi xu hướng thị trường. Tóm tắt AI giúp tôi tiết kiệm hàng giờ mỗi ngày.",
+    "author1": "Alex Thompson",
+    "role1": "Nhà sáng lập Startup",
+    "quote2": "Là nhà báo, tôi cần theo dõi nhiều câu chuyện. BranFi giúp tôi phát hiện sự kiện quan trọng trước khi chúng trở nên phổ biến.",
+    "author2": "Maria Rodriguez",
+    "role2": "Nhà báo Công nghệ",
+    "quote3": "Khả năng tùy chỉnh thật tuyệt vời. Tôi nhận được chính xác thông tin cần thiết, theo định dạng tôi muốn, khi tôi cần.",
+    "author3": "David Chen",
+    "role3": "Chuyên viên Phân tích Đầu tư"
+  },
+  "howItWorks": {
+    "title": "Cách hoạt động",
+    "subtitle": "Ba bước đơn giản cho luồng thông tin thông minh",
+    "steps": {
+      "1": "Đưa ra hướng dẫn",
+      "2": "Cấu hình nguồn nội dung",
+      "3": "Nhận thông tin theo định dạng bạn cần"
+    },
+    "descriptions": {
+      "1": "Chỉ cần nói với bot thông tin nào bạn muốn theo dõi và nhận theo định dạng nào. Sử dụng ngôn ngữ tự nhiên, như thể bạn đang giải thích cho bạn bè",
+      "2": "BranFi sẽ tự động đề xuất các nguồn được khuyến nghị (RSS feeds, reddit, github, kênh telegram), hoặc bạn có thể thêm nguồn thủ công",
+      "3": "Nhận cảnh báo khi cần thiết hoặc tóm tắt theo lịch. Chọn định dạng và lịch cập nhật của bạn"
+    }
+  },
+  "examples": {
+    "title": "Ví dụ",
+    "prompts": {
+      "1": "Theo dõi startup công nghệ mới và ý tưởng sáng tạo",
+      "2": "Giám sát tin tức, bài viết và bài đăng đề cập đến [Tên Công ty]",
+      "3": "Thu thập top-10 bài đăng Reddit phổ biến nhất từ các thread đó trong 24 giờ qua",
+      "4": "Gửi repository AI đang thịnh hành mới trên GitHub",
+      "5": "Theo dõi những đề cập đầu tiên về lỗ hổng nghiêm trọng trong sản phẩm Apple",
+      "6": "Cung cấp phân tích châm biếm hàng ngày về bài đăng từ các kênh Telegram đã cấu hình với bình luận dí dỏm và phân tích",
+      "custom": "Và bất kỳ kịch bản nào khác bạn có thể nghĩ ra..."
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "questions": {
+      "free": {
+        "q": "BranFi có miễn phí không?",
+        "a": "Có, BranFi cung cấp gói miễn phí sử dụng các mô hình mã nguồn mở. Mặc dù chất lượng có thể thấp hơn một chút so với premium, vẫn cung cấp lọc và tóm tắt thông tin hiệu quả."
+      },
+      "subscription": {
+        "q": "Gói premium bao gồm những gì?",
+        "a": "Gói premium sử dụng các mô hình AI tiên tiến cho tóm tắt và phân tích chất lượng tốt hơn. Cũng bao gồm các tính năng bổ sung như cập nhật thường xuyên hơn, xử lý ưu tiên, truy cập nguồn thông tin premium và giới hạn cao hơn + tìm kiếm tin tức internet theo yêu cầu thông qua Open AI."
+      },
+      "streams": {
+        "q": "BranFi có hỗ trợ nhiều luồng không?",
+        "a": "Có, bạn có thể tạo nhiều luồng thông tin và sắp xếp chúng vào các thư mục."
+      },
+      "customization": {
+        "q": "Các bản tóm tắt có thể tùy chỉnh như thế nào?",
+        "a": "Các bản tóm tắt hoàn toàn có thể tùy chỉnh thông qua prompt của riêng bạn. Bạn có thể chỉ định chính xác cách bạn muốn thông tin được xử lý, phân tích và trình bày. Điều này bao gồm định dạng, mức độ chi tiết, lĩnh vực trọng tâm và giọng điệu (từ trung lập và phân tích đến đàm thoại hơn hoặc thậm chí hài hước). Bạn cũng có thể đặt yêu cầu phân tích cụ thể và tùy chỉnh phong cách viết theo sở thích của mình."
+      },
+      "time": {
+        "q": "Tôi có thể thay đổi thời gian nhận cập nhật không?",
+        "a": "Có, BranFi cung cấp các chế độ giao hàng linh hoạt: ASAP (nhận cập nhật ngay khi xuất hiện), theo yêu cầu (yêu cầu cập nhật khi cần), hoặc theo lịch (nhận tóm tắt hàng ngày hoặc hàng tuần vào thời gian thuận tiện cho bạn)."
+      },
+      "sources": {
+        "q": "BranFi có thể phân tích những nguồn nào?",
+        "a": "BranFi có thể xử lý nội dung từ nhiều nguồn khác nhau: bất kỳ trang web nào có RSS feeds + mọi thứ được hỗ trợ bởi RSSHub, kênh Telegram, Reddit, GitHub, Twitter (dự kiến). Để thiết lập nguồn, chỉ cần gửi liên kết trang web, BranFi sẽ tự động tìm RSS feed hoặc liên kết RSSHub"
+      },
+      "language": {
+        "q": "Nội dung được giao bằng ngôn ngữ nào?",
+        "a": "BranFi tự động dịch tất cả nội dung sang ngôn ngữ mà bạn đã viết hướng dẫn"
+      }
+    }
+  },
+  "comparison": {
+    "title": "Miễn phí vs Premium",
+    "trial": "🎁 Nhận 3 ngày tính năng premium miễn phí",
+    "features": {
+      "streams": {
+        "name": "Số luồng",
+        "free": "1",
+        "premium": "20"
+      },
+      "sources": {
+        "name": "Số nguồn",
+        "free": "5",
+        "premium": "100"
+      },
+      "rss": {
+        "name": "RSS",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "rsshub": {
+        "name": "RSSHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "github": {
+        "name": "GitHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "reddit": {
+        "name": "Reddit",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "twitter": {
+        "name": "Twitter",
+        "free": "—",
+        "premium": "sắp có"
+      },
+      "analysis": {
+        "name": "AI",
+        "free": "mô hình miễn phí",
+        "premium": "GPT-4o"
+      },
+      "web_search": {
+        "name": "Tìm kiếm web tùy ý",
+        "free": "—",
+        "premium": "✅"
+      },
+      "price": {
+        "name": "Giá hàng tháng",
+        "free": "Miễn phí",
+        "premium": "$12"
+      }
+    }
+  },
+  "footer": {
+    "madeWith": "Được tạo với",
+    "links": {
+      "telegram": "Bot Telegram",
+      "github": "GitHub",
+      "privacy": "Chính sách Bảo mật",
+      "disclaimer": "Tuyên bố Miễn trừ",
+      "terms": "Điều khoản Sử dụng",
+      "contact": "Liên hệ"
+    }
+  },
+  "privacy": {
+    "title": "Chính sách Bảo mật",
+    "sections": {
+      "introduction": {
+        "title": "Giới thiệu",
+        "content": "Chính sách Bảo mật này giải thích cách BranFi ('chúng tôi', 'của chúng tôi') thu thập, sử dụng và bảo vệ thông tin của bạn khi sử dụng dịch vụ của chúng tôi. Chúng tôi cam kết đảm bảo quyền riêng tư của bạn và bảo vệ dữ liệu của bạn theo Quy định Bảo vệ Dữ liệu Chung (GDPR) và các luật bảo vệ dữ liệu khác có liên quan."
+      },
+      "definitions": {
+        "title": "Định nghĩa chính",
+        "content": "Để giúp bạn hiểu rõ hơn về chính sách này, đây là những thuật ngữ chính chúng tôi sử dụng:",
+        "list": [
+          "Dữ liệu Cá nhân: ID Telegram của bạn, đây là định danh cá nhân duy nhất chúng tôi thu thập",
+          "Luồng Thông tin: Hướng dẫn tùy chỉnh của bạn để lọc thông tin",
+          "Xử lý: Cách chúng tôi xử lý và tổ chức dữ liệu của bạn",
+          "Bộ điều khiển: BranFi, với tư cách là tổ chức quyết định cách dữ liệu của bạn được xử lý",
+          "Bộ xử lý: Dịch vụ của bên thứ ba chúng tôi sử dụng để cung cấp dịch vụ"
+        ]
+      },
+      "dataCollection": {
+        "title": "Dữ liệu chúng tôi thu thập",
+        "content": "Chúng tôi tuân thủ phương pháp tối giản trong việc thu thập dữ liệu. Dữ liệu cá nhân duy nhất chúng tôi thu thập là ID Telegram của bạn, điều này cần thiết để cung cấp dịch vụ. Chúng tôi cũng lưu trữ hướng dẫn luồng thông tin của bạn, nhưng chúng không liên kết với bất kỳ thông tin cá nhân nào khác ngoài ID Telegram của bạn."
+      },
+      "legalBasis": {
+        "title": "Cơ sở pháp lý để xử lý",
+        "content": "Chúng tôi xử lý dữ liệu của bạn dựa trên các cơ sở pháp lý sau được định nghĩa bởi GDPR:",
+        "list": [
+          "Thực hiện Hợp đồng: Để cung cấp dịch vụ luồng thông tin cho bạn",
+          "Lợi ích Hợp pháp: Để cải thiện và duy trì dịch vụ của chúng tôi",
+          "Đồng ý: Khi bạn đồng ý rõ ràng với các hoạt động xử lý cụ thể",
+          "Nghĩa vụ Pháp lý: Để tuân thủ các luật và quy định có liên quan"
+        ]
+      },
+      "dataUsage": {
+        "title": "Cách chúng tôi sử dụng dữ liệu của bạn",
+        "content": "Dữ liệu của bạn được sử dụng duy nhất cho:",
+        "list": [
+          "Cung cấp luồng thông tin cá nhân hóa",
+          "Duy trì và cải thiện dịch vụ của chúng tôi",
+          "Thông báo cập nhật dịch vụ",
+          "Phản hồi yêu cầu hỗ trợ của bạn",
+          "Đảm bảo bảo mật dịch vụ và ngăn chặn lạm dụng"
+        ]
+      },
+      "dataRetention": {
+        "title": "Lưu trữ dữ liệu",
+        "content": "Chúng tôi chỉ lưu trữ dữ liệu của bạn trong thời gian cần thiết để cung cấp dịch vụ. Bạn có thể xóa dữ liệu của mình bất cứ lúc nào thông qua bot Telegram của chúng tôi. Khi bạn xóa tài khoản, tất cả dữ liệu liên quan sẽ được loại bỏ hoàn toàn khỏi hệ thống của chúng tôi trong vòng 30 ngày."
+      },
+      "dataSharing": {
+        "title": "Chia sẻ dữ liệu và bên thứ ba",
+        "content": "Chúng tôi không bán, trao đổi hoặc cho thuê dữ liệu cá nhân của bạn cho bên thứ ba. Chúng tôi có thể chia sẻ dữ liệu của bạn với các nhà cung cấp dịch vụ đáng tin cậy giúp chúng tôi vận hành dịch vụ, nhưng họ có nghĩa vụ giữ thông tin của bạn bảo mật và an toàn."
+      },
+      "userRights": {
+        "title": "Quyền GDPR của bạn",
+        "content": "Là người dùng, bạn có các quyền sau:",
+        "list": [
+          "Quyền truy cập dữ liệu cá nhân của bạn",
+          "Quyền sửa chữa dữ liệu không chính xác",
+          "Quyền xóa ('quyền được quên')",
+          "Quyền hạn chế xử lý",
+          "Quyền di chuyển dữ liệu",
+          "Quyền phản đối việc xử lý",
+          "Quyền rút lại sự đồng ý"
+        ]
+      },
+      "dataProtection": {
+        "title": "Biện pháp bảo vệ dữ liệu",
+        "content": "Chúng tôi thực hiện các biện pháp kỹ thuật và tổ chức phù hợp để đảm bảo mức độ bảo mật phù hợp với rủi ro, bao gồm mã hóa, kiểm soát truy cập và đánh giá bảo mật thường xuyên."
+      },
+      "cookies": {
+        "title": "Cookie và theo dõi",
+        "content": "Trang web của chúng tôi không sử dụng bất kỳ cookie hoặc công cụ theo dõi nào. Chúng tôi ưu tiên quyền riêng tư của bạn và giảm thiểu việc thu thập dữ liệu. Giao diện bot Telegram, là nền tảng dịch vụ chính của chúng tôi, hoạt động độc lập với cookie trình duyệt hoặc cơ chế theo dõi."
+      },
+      "updates": {
+        "title": "Cập nhật chính sách bảo mật",
+        "content": "Chúng tôi có thể cập nhật chính sách bảo mật này từ thời gian này sang thời gian khác. Bất kỳ thay đổi nào sẽ được phản ánh trên trang này và, nếu quan trọng, sẽ được thông báo thông qua bot Telegram của chúng tôi. Chúng tôi khuyến nghị xem xét chính sách này định kỳ."
+      },
+      "contact": {
+        "title": "Liên hệ với chúng tôi",
+        "content": "Đối với bất kỳ câu hỏi nào về chính sách bảo mật này hoặc để thực hiện quyền của bạn, vui lòng liên hệ với chúng tôi tại support@branfi.com hoặc thông qua bot Telegram của chúng tôi. Bạn cũng có quyền nộp đơn khiếu nại với cơ quan bảo vệ dữ liệu địa phương của mình."
+      }
+    }
+  },
+  "terms": {
+    "title": "Điều khoản Sử dụng",
+    "sections": {
+      "introduction": {
+        "title": "Giới thiệu",
+        "content": "Điều khoản Sử dụng này ('Điều khoản') quy định việc truy cập và sử dụng dịch vụ BranFi của bạn. Bằng cách sử dụng dịch vụ của chúng tôi, bạn đồng ý tuân thủ các Điều khoản này. Nếu bạn không đồng ý với bất kỳ phần nào của Điều khoản này, bạn không được phép truy cập dịch vụ của chúng tôi."
+      },
+      "definitions": {
+        "title": "Định nghĩa",
+        "content": "Để giúp bạn hiểu các Điều khoản này, đây là những định nghĩa chính:",
+        "list": [
+          "Dịch vụ: Nền tảng BranFi cho streaming và lọc thông tin",
+          "Người dùng: Bất kỳ ai truy cập hoặc sử dụng Dịch vụ của chúng tôi",
+          "Nội dung: Thông tin được thu thập và xử lý thông qua Dịch vụ của chúng tôi",
+          "Luồng Thông tin: Bộ lọc thông tin có thể tùy chỉnh được tạo bởi Người dùng",
+          "Nền tảng: Bot Telegram và giao diện web liên quan"
+        ]
+      },
+      "serviceDescription": {
+        "title": "Mô tả dịch vụ",
+        "content": "BranFi cung cấp dịch vụ được hỗ trợ bởi AI thu thập và lọc nội dung từ nhiều nguồn công khai khác nhau để tạo luồng thông tin cá nhân hóa. Dịch vụ hoạt động thông qua giao diện bot Telegram và có thể bao gồm các tính năng web bổ sung."
+      },
+      "userObligations": {
+        "title": "Nghĩa vụ của người dùng",
+        "content": "Là người dùng dịch vụ của chúng tôi, bạn đồng ý:",
+        "list": [
+          "Cung cấp thông tin chính xác khi sử dụng dịch vụ",
+          "Chỉ sử dụng dịch vụ cho mục đích hợp pháp",
+          "Không cố gắng vượt qua bất kỳ hạn chế dịch vụ nào",
+          "Không sử dụng dịch vụ để theo dõi hoặc giám sát cá nhân",
+          "Không sử dụng dịch vụ để truyền bá thông tin sai lệch",
+          "Tôn trọng quyền sở hữu trí tuệ của người khác",
+          "Không cố gắng dịch ngược hoặc sửa đổi dịch vụ"
+        ]
+      },
+      "intellectualProperty": {
+        "title": "Quyền sở hữu trí tuệ",
+        "content": "Dịch vụ, bao gồm nội dung gốc, tính năng và chức năng của nó, thuộc sở hữu của BranFi và được bảo vệ bởi các luật quốc tế về bản quyền, thương hiệu, bằng sáng chế, bí mật thương mại và các luật sở hữu trí tuệ khác."
+      },
+      "limitations": {
+        "title": "Hạn chế dịch vụ",
+        "content": "Vui lòng lưu ý những hạn chế sau:",
+        "list": [
+          "Dịch vụ chỉ cung cấp thông tin từ các nguồn công khai",
+          "Chúng tôi không thể đảm bảo độ chính xác của thông tin được thu thập",
+          "Tính khả dụng của dịch vụ có thể thay đổi và không được đảm bảo",
+          "Chúng tôi có quyền sửa đổi hoặc ngừng các tính năng",
+          "Truy cập vào một số tính năng có thể bị hạn chế hoặc yêu cầu thanh toán"
+        ]
+      },
+      "termination": {
+        "title": "Chấm dứt quyền truy cập",
+        "content": "Chúng tôi có quyền chấm dứt hoặc tạm ngừng ngay lập tức quyền truy cập vào dịch vụ của chúng tôi mà không cần thông báo trước hoặc chịu trách nhiệm vì bất kỳ lý do gì, bao gồm vi phạm Điều khoản. Sau khi chấm dứt, quyền sử dụng dịch vụ của bạn sẽ ngay lập tức chấm dứt."
+      },
+      "liability": {
+        "title": "Giới hạn trách nhiệm",
+        "content": "BranFi sẽ không chịu trách nhiệm cho bất kỳ thiệt hại gián tiếp, ngẫu nhiên, đặc biệt, hậu quả hoặc trừng phạt nào phát sinh từ việc sử dụng hoặc không thể sử dụng dịch vụ."
+      },
+      "changes": {
+        "title": "Thay đổi điều khoản",
+        "content": "Chúng tôi có quyền sửa đổi các Điều khoản này bất cứ lúc nào. Chúng tôi sẽ thông báo cho người dùng về bất kỳ thay đổi quan trọng nào thông qua bot Telegram của chúng tôi. Việc tiếp tục sử dụng dịch vụ sau những thay đổi như vậy tạo thành sự chấp nhận Điều khoản đã cập nhật."
+      },
+      "governingLaw": {
+        "title": "Luật chi phối",
+        "content": "Các Điều khoản này sẽ được điều chỉnh và giải thích theo luật pháp của khu vực tài phán nơi BranFi hoạt động, không quan tâm đến các quy định xung đột pháp luật của nó."
+      },
+      "contact": {
+        "title": "Thông tin liên hệ",
+        "content": "Đối với bất kỳ câu hỏi nào về Điều khoản Sử dụng này, vui lòng liên hệ với chúng tôi tại support@branfi.com hoặc thông qua bot Telegram của chúng tôi."
+      }
+    }
+  },
+  "disclaimer": {
+    "title": "Tuyên bố Miễn trừ",
+    "sections": {
+      "contentAggregation": {
+        "title": "Tổng hợp nội dung",
+        "content": "BranFi tổng hợp nội dung của bên thứ ba từ nhiều nguồn khác nhau, bao gồm các trang tin tức, diễn đàn, mạng xã hội và RSS feeds. Chúng tôi không tạo, sửa đổi hoặc xác minh độ chính xác của nội dung này."
+      },
+      "noControl": {
+        "title": "Không kiểm soát nội dung",
+        "content": "Chúng tôi không kiểm soát và không đảm bảo về độ chính xác, tính đầy đủ hoặc độ tin cậy của bất kỳ nội dung nào được tổng hợp thông qua dịch vụ của chúng tôi. Người dùng nên sử dụng phán đoán riêng của mình khi tiêu thụ và hành động dựa trên thông tin thu được thông qua BranFi."
+      },
+      "limitations": {
+        "title": "Hạn chế dịch vụ",
+        "content": "Dịch vụ chỉ dành cho mục đích thông tin. Không nên sử dụng cho:",
+        "list": [
+          "Theo dõi hoặc giám sát cá nhân",
+          "Tiến hành các hoạt động bất hợp pháp",
+          "Truyền bá thông tin sai lệch",
+          "Bất kỳ mục đích nào vi phạm luật hoặc quy định có liên quan"
+        ]
+      },
+      "noLiability": {
+        "title": "Không chịu trách nhiệm",
+        "content": "BranFi và nhóm của mình sẽ không chịu trách nhiệm cho bất kỳ thiệt hại hoặc tổn thất nào do việc sử dụng dịch vụ của chúng tôi hoặc dựa vào thông tin thu được thông qua nó. Người dùng truy cập và sử dụng dịch vụ với rủi ro của riêng họ."
+      },
+      "changes": {
+        "title": "Thay đổi dịch vụ",
+        "content": "Chúng tôi có quyền sửa đổi, tạm ngừng hoặc ngừng bất kỳ phần nào của dịch vụ bất cứ lúc nào mà không cần thông báo trước. Chúng tôi sẽ không chịu trách nhiệm cho bất kỳ sửa đổi, tạm ngừng hoặc ngừng dịch vụ nào."
+      },
+      "contact": {
+        "title": "Liên hệ",
+        "content": "Nếu bạn có câu hỏi về nội dung được tổng hợp thông qua dịch vụ của chúng tôi hoặc về tuyên bố miễn trừ này, vui lòng liên hệ với chúng tôi thông qua bot Telegram của chúng tôi."
+      }
+    }
+  },
+  "seo": {
+    "defaultTitle": "Luồng Thông tin được Hỗ trợ bởi AI",
+    "defaultDescription": "Lọc nhiễu thông tin với luồng được hỗ trợ bởi AI phù hợp với sở thích của bạn. Nhận thông tin chi tiết cá nhân hóa từ nhiều nguồn ở một nơi.",
+    "defaultKeywords": "luồng thông tin AI, tin tức cá nhân hóa, lọc thông tin, bot telegram, tổng hợp tin tức, feed tin tức cá nhân"
+  }
+} 

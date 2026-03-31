@@ -1,0 +1,316 @@
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  extensions = [vector]
+}
+
+enum Plan {
+  FREE
+  PREMIUM
+}
+
+enum SourceType {
+  RSS
+  RSSHUB
+  REDDIT
+}
+
+enum SendMode {
+  DEMAND
+  ASAP
+  SCHEDULE
+}
+
+enum SendSchedule {
+  DAILY
+  WEEKLY
+}
+
+enum ScheduleDay {
+  MONDAY
+  TUESDAY
+  WEDNESDAY
+  THURSDAY
+  FRIDAY
+  SATURDAY
+  SUNDAY
+}
+
+enum ArticleType {
+  POST
+  NEWS
+  ARTICLE
+}
+
+enum PaymentProvider {
+  NOWPAYMENTS
+  STRIPE
+  PAYPAL
+  BANK
+  OTHER
+}
+
+enum TransactionType {
+  ONE_TIME
+  SUBSCRIPTION
+  REFUND
+  HOLD
+  PAYOUT
+}
+
+enum TransactionStatus {
+  PENDING
+  WAITING
+  CONFIRMING
+  PARTIALLY_PAID
+  PAID
+  SENDING
+  CONFIRMED
+  FINISHED
+  FAILED
+  CANCELLED
+  EXPIRED
+}
+
+model User {
+  id           String     @id @default(cuid())
+  lang         String     @default("en")
+  plan         Plan       @default(FREE)
+  planStartsAt DateTime
+  planEndsAt   DateTime?  
+  planExpiresSoonNotifiedAt DateTime?
+  telegramId      String     @unique
+  username        String?
+  firstName       String?
+  lastName        String?
+  createdAt       DateTime   @default(now())
+  updatedAt       DateTime   @updatedAt
+  timezoneOffset  Int?    
+  
+  // Relations
+  topics          TopicUser[]
+  usage           Usage[]
+  paymentRequests PaymentRequest[]
+  referralsMade   Referral[]         @relation("Inviter")
+  invitedBy       Referral?          @relation("Invited")
+  
+  // Relations to topics user created
+  createdTopics   Topic[]  @relation("UserCreatedTopics")
+  
+  @@map("users")
+  @@index([telegramId])
+  @@index([plan])
+}
+
+model Topic {
+  id                  String                          @id @default(cuid())
+  title               String
+  prompt              String         
+  promptEmbedding     Unsupported("vector(1024)")?
+  processedPrompt     Json                            
+  createdBy           User?                           @relation("UserCreatedTopics", fields: [createdById], references: [id])
+  createdById         String?
+  sources             TopicSource[]
+  articleLinks        TopicArticle[]
+  createdAt           DateTime                        @default(now())
+  users               TopicUser[]
+  recommendedSources  String[]                        @default([])
+  
+  @@map("topics")
+  @@index([createdById])
+}
+
+model TopicUser {
+  id             String       @id @default(cuid())
+  user           User         @relation(fields: [userId], references: [id])
+  userId         String
+  topic          Topic        @relation(fields: [topicId], references: [id])
+  topicId        String
+  mode           SendMode     @default(DEMAND)
+  schedule       SendSchedule?
+  scheduleDay    ScheduleDay?
+  scheduleTime   String?
+  lastResponseAt DateTime?
+  disabled       Boolean      @default(false) // отключён из-за лимита тарифа
+  powerSearch    Boolean      @default(true)
+  createdAt      DateTime     @default(now())
+
+  @@unique([userId, topicId])
+  @@map("topic_users")
+}
+
+model Source {
+  id          String        @id @default(cuid())
+  url         String        @unique
+  type        SourceType
+  name        String?
+  description String?
+  articles    Article[]
+  topics      TopicSource[]
+  createdAt   DateTime      @default(now())
+  lastParsed  DateTime?
+  
+  @@map("sources")
+  @@index([type])
+}
+
+model TopicSource {
+  id        String   @id @default(cuid())
+  topic     Topic    @relation(fields: [topicId], references: [id])
+  topicId   String
+  source    Source   @relation(fields: [sourceId], references: [id])
+  sourceId  String
+  createdAt DateTime @default(now())
+
+  @@unique([topicId, sourceId])
+  @@map("topic_sources")
+}
+
+model Article {
+  id               String                       @id @default(cuid())
+  title            String
+  url              String                       
+  content          String
+  summary          String?
+  summaryEmbedding Unsupported("vector(1024)")?  
+  scoring          Json?   
+  source           Source                       @relation(fields: [sourceId], references: [id])
+  sourceId         String
+  type             ArticleType                  @default(POST)
+  timestamp        DateTime
+  createdAt        DateTime                     @default(now())
+  topicLinks       TopicArticle[]
+  metadata         Json?
+  
+  @@unique([url, sourceId])
+  @@map("articles")
+  @@index([timestamp])
+  @@index([createdAt])
+  @@index([sourceId])
+}
+
+model TopicArticle {
+  id          String   @id @default(cuid())
+  topic       Topic    @relation(fields: [topicId], references: [id])
+  topicId     String
+  article     Article  @relation(fields: [articleId], references: [id])
+  articleId   String
+  promptScore Float?   // насколько релевантна статья для промпта в топике
+  createdAt   DateTime @default(now())
+
+  @@unique([topicId, articleId])
+  @@map("topic_articles")
+}
+
+model Usage {
+  id          String   @id @default(cuid())
+  userId      String
+  requestType String
+  model       String
+  tokensIn    Int
+  tokensOut   Int
+  tokens      Int
+  createdAt   DateTime @default(now())
+  
+  // Relations
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@map("usage")
+  @@index([userId])
+  @@index([createdAt])
+  @@index([userId, createdAt])
+}
+
+model Translation {
+  id   String @id @default(cuid())
+  key  String
+  lang String
+  text String
+  
+  @@map("translations")
+  @@unique([key, lang])
+  @@index([lang])
+}
+
+model SubscriptionPlan {
+  id             String   @id // e.g. "m_premium_1"
+  plan           Plan     @default(PREMIUM)
+  months         Int      // Duration in months (1-12)
+  priceUsdCents  Int      // Total price in USD cents (e.g. 1200 – 9900)
+  createdAt      DateTime @default(now())
+
+  // Relations
+  paymentRequests PaymentRequest[]
+
+  @@unique([plan, months])
+  @@map("subscription_plans")
+}
+
+model PaymentRequest {
+  id                  String            @id @default(cuid())
+  user                User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId              String
+  subscriptionPlan    SubscriptionPlan  @relation(fields: [subscriptionPlanId], references: [id])
+  subscriptionPlanId  String
+  provider            PaymentProvider   @default(NOWPAYMENTS)
+  status              TransactionStatus @default(PENDING)
+  priceUsdCents       Int               
+  amountCrypto        Float             @default(0)
+  payCurrency         String?           
+  payAddress          String?           
+  providerRequestId   String?           @unique
+  createdAt           DateTime          @default(now())
+  updatedAt           DateTime          @updatedAt
+
+  // Relations
+  transactions        Transaction[]
+
+  @@index([userId])
+  @@index([subscriptionPlanId])
+  @@map("payment_requests")
+}
+
+model Transaction {
+  id                 String            @id @default(cuid())
+  paymentRequest     PaymentRequest    @relation(fields: [paymentRequestId], references: [id], onDelete: Cascade)
+  paymentRequestId   String
+  type               TransactionType
+  provider           PaymentProvider
+  providerPaymentId  String?           @unique
+  amountUsdCents     Int?              // Amount in fiat cents (for accounting)
+  amountCrypto       Float?            // Amount in crypto units
+  currency           String            // Currency ticker (BTC, ETH, USDT, etc.)
+  status             TransactionStatus @default(PENDING)
+  rawData            Json?             // Raw callback / payload data for audit
+  createdAt          DateTime          @default(now())
+  updatedAt          DateTime          @updatedAt
+
+  @@index([paymentRequestId])
+  @@index([status])
+  @@map("transactions")
+}
+
+model Referral {
+  id            String   @id @default(cuid())
+  inviter       User     @relation("Inviter", fields: [inviterId], references: [id])
+  inviterId     String
+  referal       User     @relation("Invited", fields: [referalId], references: [id], onDelete: Cascade)
+  referalId     String   @unique
+  createdAt     DateTime @default(now())
+
+  @@unique([inviterId, referalId])
+  @@index([inviterId])
+  @@map("referrals")
+}
+
+model BrokenSources {
+  url         String    @id
+  createdAt   DateTime @default(now())
+
+  @@map("broken_sources")
+}

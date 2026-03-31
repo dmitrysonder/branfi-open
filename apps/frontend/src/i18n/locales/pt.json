@@ -1,0 +1,341 @@
+{
+  "simpleMode": "Mais simples",
+  "hero": {
+    "slogan": "Fluxos de informação inteligentes",
+    "subtitle": "Filtre o ruído informacional com IA. BranFi coleta, filtra e analisa conteúdo baseado no seu prompt personalizado e fontes configuráveis",
+    "cta": "Começar no Telegram"
+  },
+  "testimonials": {
+    "title": "O que dizem os usuários",
+    "subtitle": "Junte-se a milhares de profissionais que confiam no BranFi para suas necessidades de informação",
+    "quote1": "BranFi mudou completamente como eu rastreio tendências de mercado. Resumos com IA me economizam horas todos os dias.",
+    "author1": "Alex Thompson",
+    "role1": "Fundador de Startup",
+    "quote2": "Como jornalista, preciso acompanhar várias histórias. BranFi me ajuda a detectar eventos importantes antes que se tornem mainstream.",
+    "author2": "Maria Rodriguez",
+    "role2": "Jornalista de Tech",
+    "quote3": "As possibilidades de personalização são fantásticas. Recebo exatamente a informação que preciso, no formato que quero, quando preciso.",
+    "author3": "David Chen",
+    "role3": "Analista de Investimentos"
+  },
+  "howItWorks": {
+    "title": "Como funciona",
+    "subtitle": "Três passos simples para fluxo de informação inteligente",
+    "steps": {
+      "1": "Dê instruções",
+      "2": "Configure fontes de conteúdo",
+      "3": "Obtenha informação no formato que você precisa"
+    },
+    "descriptions": {
+      "1": "Simplesmente diga ao bot qual informação você quer rastrear e em que formato recebê-la. Use linguagem natural, como se estivesse explicando a um amigo",
+      "2": "BranFi sugerirá automaticamente recomendações de fontes (feeds RSS, reddit, github, canais telegram), ou você pode adicionar fontes manualmente",
+      "3": "Receba alertas quando necessário ou resumos agendados. Escolha seu formato e cronograma de atualizações"
+    }
+  },
+  "examples": {
+    "title": "Exemplos",
+    "prompts": {
+      "1": "Rastrear novas startups de tecnologia e ideias inovadoras",
+      "2": "Monitorar notícias, artigos e posts mencionando [Nome da Empresa]",
+      "3": "Coletar top-10 posts mais populares do Reddit de tais threads nas últimas 24 horas",
+      "4": "Enviar novos repositórios de IA trending no GitHub",
+      "5": "Rastrear primeiras menções de vulnerabilidades críticas em produtos Apple",
+      "6": "Fornecer análises sarcásticas diárias de posts de canais Telegram configurados com comentários espirituosos e análise",
+      "custom": "E quaisquer outros cenários que você possa pensar..."
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "questions": {
+      "free": {
+        "q": "O BranFi é gratuito?",
+        "a": "Sim, BranFi oferece um plano gratuito usando modelos open-source. Embora a qualidade possa ser ligeiramente inferior ao premium, ainda fornece filtragem e resumo de informações eficazes."
+      },
+      "subscription": {
+        "q": "O que está incluído na assinatura premium?",
+        "a": "A assinatura premium usa modelos de IA avançados para resumos e análises de melhor qualidade. Também inclui recursos adicionais como atualizações mais frequentes, processamento prioritário, acesso a fontes de informação premium e limites mais altos + busca de notícias na internet sob demanda via Open AI."
+      },
+      "streams": {
+        "q": "O BranFi suporta múltiplos fluxos?",
+        "a": "Sim, você pode criar múltiplos fluxos de informação e organizá-los em pastas."
+      },
+      "customization": {
+        "q": "Quão personalizáveis são os resumos?",
+        "a": "Os resumos são totalmente personalizáveis através dos seus próprios prompts. Você pode especificar exatamente como quer que a informação seja processada, analisada e apresentada. Isso inclui formato, nível de detalhe, áreas de foco e tom (de neutro e analítico a mais conversacional ou até humorístico). Você também pode definir requisitos de análise específicos e personalizar o estilo de escrita conforme suas preferências."
+      },
+      "time": {
+        "q": "Posso alterar o horário de receber atualizações?",
+        "a": "Sim, BranFi oferece modos de entrega flexíveis: ASAP (receba atualizações assim que aparecerem), sob demanda (solicite atualizações quando necessário), ou agendado (receba resumos diários ou semanais no seu horário conveniente)."
+      },
+      "sources": {
+        "q": "Quais fontes o BranFi pode analisar?",
+        "a": "BranFi pode processar conteúdo de várias fontes: qualquer site com feeds RSS + tudo suportado pelo RSSHub, canais Telegram, Reddit, GitHub, Twitter (planejado). Para configurar uma fonte, apenas envie um link do site, BranFi encontrará automaticamente o feed RSS ou link RSSHub"
+      },
+      "language": {
+        "q": "Em que idioma o conteúdo é entregue?",
+        "a": "BranFi traduz automaticamente todo o conteúdo para o idioma em que você escreveu suas instruções"
+      }
+    }
+  },
+  "comparison": {
+    "title": "Gratuito vs Premium",
+    "trial": "🎁 Obtenha 3 dias de recursos premium gratuitamente",
+    "features": {
+      "streams": {
+        "name": "Número de fluxos",
+        "free": "1",
+        "premium": "20"
+      },
+      "sources": {
+        "name": "Número de fontes",
+        "free": "5",
+        "premium": "100"
+      },
+      "rss": {
+        "name": "RSS",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "rsshub": {
+        "name": "RSSHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "github": {
+        "name": "GitHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "reddit": {
+        "name": "Reddit",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "twitter": {
+        "name": "Twitter",
+        "free": "—",
+        "premium": "em breve"
+      },
+      "analysis": {
+        "name": "IA",
+        "free": "modelos gratuitos",
+        "premium": "GPT-4o"
+      },
+      "web_search": {
+        "name": "Busca web arbitrária",
+        "free": "—",
+        "premium": "✅"
+      },
+      "price": {
+        "name": "Preço mensal",
+        "free": "Gratuito",
+        "premium": "$12"
+      }
+    }
+  },
+  "footer": {
+    "madeWith": "Feito com",
+    "links": {
+      "telegram": "Bot do Telegram",
+      "github": "GitHub",
+      "privacy": "Política de Privacidade",
+      "disclaimer": "Aviso Legal",
+      "terms": "Termos de Uso",
+      "contact": "Contato"
+    }
+  },
+  "privacy": {
+    "title": "Política de Privacidade",
+    "sections": {
+      "introduction": {
+        "title": "Introdução",
+        "content": "Esta Política de Privacidade explica como a BranFi ('nós', 'nosso') coleta, usa e protege suas informações ao usar nosso serviço. Estamos comprometidos em garantir sua privacidade e proteger seus dados de acordo com o Regulamento Geral de Proteção de Dados (GDPR) e outras leis de proteção de dados aplicáveis."
+      },
+      "definitions": {
+        "title": "Definições Principais",
+        "content": "Para ajudá-lo a entender melhor esta política, aqui estão os principais termos que usamos:",
+        "list": [
+          "Dados Pessoais: Seu ID do Telegram, que é o único identificador pessoal que coletamos",
+          "Fluxos de Informação: Suas instruções personalizadas para filtrar informações",
+          "Processamento: Como lidamos e organizamos seus dados",
+          "Controlador: BranFi, como a organização que determina como seus dados são processados",
+          "Processador: Serviços de terceiros que usamos para fornecer nosso serviço"
+        ]
+      },
+      "dataCollection": {
+        "title": "Dados que Coletamos",
+        "content": "Seguimos uma abordagem minimalista na coleta de dados. Os únicos dados pessoais que coletamos são seu ID do Telegram, que é necessário para fornecer nosso serviço. Também armazenamos suas instruções de fluxo de informação, mas elas não estão vinculadas a nenhuma informação pessoal além do seu ID do Telegram."
+      },
+      "legalBasis": {
+        "title": "Base Legal para Processamento",
+        "content": "Processamos seus dados com base nas seguintes bases legais definidas pelo GDPR:",
+        "list": [
+          "Execução de Contrato: Para fornecer nosso serviço de fluxo de informação",
+          "Interesses Legítimos: Para melhorar e manter nosso serviço",
+          "Consentimento: Quando você concorda explicitamente com atividades de processamento específicas",
+          "Obrigações Legais: Para cumprir as leis e regulamentos aplicáveis"
+        ]
+      },
+      "dataUsage": {
+        "title": "Como Usamos Seus Dados",
+        "content": "Seus dados são usados exclusivamente para:",
+        "list": [
+          "Fornecer fluxos de informação personalizados",
+          "Manter e melhorar nosso serviço",
+          "Comunicar atualizações do serviço",
+          "Responder às suas solicitações de suporte",
+          "Garantir a segurança do serviço e prevenir abusos"
+        ]
+      },
+      "dataRetention": {
+        "title": "Retenção de Dados",
+        "content": "Retemos seus dados apenas pelo tempo necessário para fornecer nosso serviço. Você pode excluir seus dados a qualquer momento através do nosso bot do Telegram. Quando você exclui sua conta, todos os dados associados são completamente removidos de nossos sistemas em 30 dias."
+      },
+      "dataSharing": {
+        "title": "Compartilhamento de Dados e Terceiros",
+        "content": "Não vendemos, trocamos ou alugamos seus dados pessoais para terceiros. Podemos compartilhar seus dados com provedores de serviços confiáveis que nos ajudam a operar nosso serviço, mas eles são obrigados a manter suas informações confidenciais e seguras."
+      },
+      "userRights": {
+        "title": "Seus Direitos GDPR",
+        "content": "Como usuário, você tem os seguintes direitos:",
+        "list": [
+          "Direito de acessar seus dados pessoais",
+          "Direito de retificar dados imprecisos",
+          "Direito ao apagamento ('direito ao esquecimento')",
+          "Direito de restringir o processamento",
+          "Direito à portabilidade dos dados",
+          "Direito de se opor ao processamento",
+          "Direito de retirar o consentimento"
+        ]
+      },
+      "dataProtection": {
+        "title": "Medidas de Proteção de Dados",
+        "content": "Implementamos medidas técnicas e organizacionais apropriadas para garantir um nível de segurança adequado ao risco, incluindo criptografia, controles de acesso e avaliações regulares de segurança."
+      },
+      "cookies": {
+        "title": "Cookies e Rastreamento",
+        "content": "Nosso site não usa cookies ou ferramentas de rastreamento. Priorizamos sua privacidade e minimizamos a coleta de dados. A interface do bot do Telegram, que é nossa principal plataforma de serviço, opera independentemente de cookies do navegador ou mecanismos de rastreamento."
+      },
+      "updates": {
+        "title": "Atualizações da Política de Privacidade",
+        "content": "Podemos atualizar esta política de privacidade periodicamente. Quaisquer alterações serão refletidas nesta página e, se substanciais, serão comunicadas através do nosso bot do Telegram. Recomendamos revisar esta política periodicamente."
+      },
+      "contact": {
+        "title": "Entre em Contato",
+        "content": "Para qualquer pergunta sobre esta política de privacidade ou para exercer seus direitos, entre em contato conosco em support@branfi.com ou através do nosso bot do Telegram. Você também tem o direito de apresentar uma reclamação à sua autoridade local de proteção de dados."
+      }
+    }
+  },
+  "terms": {
+    "title": "Termos de Uso",
+    "sections": {
+      "introduction": {
+        "title": "Introdução",
+        "content": "Estes Termos de Uso ('Termos') regem seu acesso e uso dos serviços BranFi. Ao usar nossos serviços, você concorda em cumprir estes Termos. Se você discorda de qualquer parte destes Termos, não poderá acessar nosso serviço."
+      },
+      "definitions": {
+        "title": "Definições",
+        "content": "Para ajudá-lo a entender estes Termos, aqui estão as definições principais:",
+        "list": [
+          "Serviço: A plataforma BranFi para streaming e filtragem de informações",
+          "Usuário: Qualquer pessoa que acessa ou usa nosso Serviço",
+          "Conteúdo: Informação coletada e processada através do nosso Serviço",
+          "Fluxos de Informação: Filtros de informação personalizáveis criados pelos Usuários",
+          "Plataforma: Bot do Telegram e interfaces web relacionadas"
+        ]
+      },
+      "serviceDescription": {
+        "title": "Descrição do Serviço",
+        "content": "BranFi fornece um serviço alimentado por IA que coleta e filtra conteúdo de várias fontes públicas para criar fluxos de informação personalizados. O serviço opera através de uma interface de bot do Telegram e pode incluir recursos web adicionais."
+      },
+      "userObligations": {
+        "title": "Obrigações do Usuário",
+        "content": "Como usuário do nosso serviço, você concorda em:",
+        "list": [
+          "Fornecer informações precisas ao usar o serviço",
+          "Usar o serviço apenas para fins legais",
+          "Não tentar contornar quaisquer restrições do serviço",
+          "Não usar o serviço para rastrear ou monitorar indivíduos",
+          "Não usar o serviço para espalhar desinformação",
+          "Respeitar os direitos de propriedade intelectual de outros",
+          "Não tentar fazer engenharia reversa ou modificar o serviço"
+        ]
+      },
+      "intellectualProperty": {
+        "title": "Direitos de Propriedade Intelectual",
+        "content": "O Serviço, incluindo seu conteúdo original, recursos e funcionalidade, é propriedade da BranFi e é protegido por leis internacionais de direitos autorais, marcas registradas, patentes, segredos comerciais e outras leis de propriedade intelectual."
+      },
+      "limitations": {
+        "title": "Limitações do Serviço",
+        "content": "Esteja ciente das seguintes limitações:",
+        "list": [
+          "O serviço fornece informações apenas de fontes públicas",
+          "Não podemos garantir a precisão das informações coletadas",
+          "A disponibilidade do serviço pode variar e não é garantida",
+          "Reservamo-nos o direito de modificar ou descontinuar recursos",
+          "O acesso a certas funcionalidades pode ser restrito ou exigir pagamento"
+        ]
+      },
+      "termination": {
+        "title": "Encerramento de Acesso",
+        "content": "Reservamo-nos o direito de encerrar ou suspender imediatamente o acesso ao nosso serviço sem aviso prévio ou responsabilidade por qualquer motivo, incluindo violação dos Termos. Após o encerramento, seu direito de usar o serviço cessa imediatamente."
+      },
+      "liability": {
+        "title": "Limitação de Responsabilidade",
+        "content": "BranFi não será responsável por quaisquer danos indiretos, incidentais, especiais, consequenciais ou punitivos decorrentes do uso ou incapacidade de usar o serviço."
+      },
+      "changes": {
+        "title": "Alterações nos Termos",
+        "content": "Reservamo-nos o direito de modificar estes Termos a qualquer momento. Notificaremos os usuários sobre quaisquer alterações substanciais através do nosso bot do Telegram. O uso continuado do serviço após tais alterações constitui aceitação dos Termos atualizados."
+      },
+      "governingLaw": {
+        "title": "Lei Aplicável",
+        "content": "Estes Termos serão regidos e interpretados de acordo com as leis da jurisdição onde a BranFi opera, sem considerar suas disposições de conflito de leis."
+      },
+      "contact": {
+        "title": "Informações de Contato",
+        "content": "Para qualquer pergunta sobre estes Termos de Uso, entre em contato conosco em support@branfi.com ou através do nosso bot do Telegram."
+      }
+    }
+  },
+  "disclaimer": {
+    "title": "Aviso Legal",
+    "sections": {
+      "contentAggregation": {
+        "title": "Agregação de Conteúdo",
+        "content": "BranFi agrega conteúdo de terceiros de várias fontes, incluindo sites de notícias, fóruns, mídias sociais e feeds RSS. Não criamos, modificamos ou verificamos a precisão deste conteúdo."
+      },
+      "noControl": {
+        "title": "Sem Controle sobre o Conteúdo",
+        "content": "Não controlamos e não garantimos a precisão, completude ou confiabilidade de qualquer conteúdo agregado através do nosso serviço. Os usuários devem usar seu próprio julgamento ao consumir e agir com base nas informações obtidas através do BranFi."
+      },
+      "limitations": {
+        "title": "Limitações do Serviço",
+        "content": "O serviço é destinado apenas para fins informativos. Não deve ser usado para:",
+        "list": [
+          "Rastrear ou monitorar indivíduos",
+          "Conduzir atividades ilegais",
+          "Espalhar desinformação",
+          "Qualquer propósito que viole leis ou regulamentos aplicáveis"
+        ]
+      },
+      "noLiability": {
+        "title": "Sem Responsabilidade",
+        "content": "BranFi e sua equipe não serão responsáveis por quaisquer danos ou perdas resultantes do uso do nosso serviço ou dependência de informações obtidas através dele. Os usuários acessam e usam o serviço por sua própria conta e risco."
+      },
+      "changes": {
+        "title": "Alterações no Serviço",
+        "content": "Reservamo-nos o direito de modificar, suspender ou descontinuar qualquer parte do serviço a qualquer momento sem aviso prévio. Não seremos responsáveis por quaisquer modificações, suspensão ou descontinuação do serviço."
+      },
+      "contact": {
+        "title": "Contato",
+        "content": "Se você tiver perguntas sobre o conteúdo agregado através do nosso serviço ou sobre este aviso legal, entre em contato conosco através do nosso bot do Telegram."
+      }
+    }
+  },
+  "seo": {
+    "defaultTitle": "Fluxos de Informação Alimentados por IA",
+    "defaultDescription": "Filtre o ruído informacional com fluxos alimentados por IA adaptados aos seus interesses. Obtenha insights personalizados de múltiplas fontes em um só lugar.",
+    "defaultKeywords": "fluxos de informação IA, notícias personalizadas, filtragem de informação, bot telegram, agregador de notícias, feed de notícias pessoal"
+  }
+} 

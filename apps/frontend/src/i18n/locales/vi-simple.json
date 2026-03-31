@@ -1,0 +1,147 @@
+{
+  "simpleMode": "Đơn giản hơn",
+  "hero": {
+    "slogan": "AI đọc giúp bạn",
+    "subtitle": "Luồng thông tin thông minh từ Internet và theo dõi",
+    "cta": "Bắt đầu trên Telegram"
+  },
+  "testimonials": {
+    "title": "Đánh giá",
+    "subtitle": "Những người tiết kiệm thời gian với BranFi",
+    "quote1": "Hết bookmark chưa đọc. BranFi đọc, tôi học.",
+    "author1": "Alex T.",
+    "role1": "Người dùng",
+    "quote2": "Giúp tôi cập nhật mà không cần đọc hết",
+    "author2": "Mai R.",
+    "role2": "Quản lý",
+    "quote3": "Như có trợ lý cá nhân đọc mọi thứ cho bạn",
+    "author3": "Dmitri K.",
+    "role3": "Doanh nhân"
+  },
+  "howItWorks": {
+    "title": "Cách hoạt động",
+    "subtitle": "Ba bước",
+    "steps": {
+      "1": "Nói điều bạn quan tâm",
+      "2": "Chọn nguồn",
+      "3": "Nhận nội dung và cảnh báo"
+    },
+    "descriptions": {
+      "1": "Đưa hướng dẫn cho AI",
+      "2": "Chúng tôi sẽ đưa ra đề xuất, nhưng bạn tự do thêm bất cứ thứ gì bạn muốn",
+      "3": "Cấu hình các chế độ: theo yêu cầu, cảnh báo, theo lịch"
+    }
+  },
+  "examples": {
+    "title": "BranFi làm được gì",
+    "prompts": {
+      "1": "Theo dõi startup của người yêu cũ (hoàn toàn để phân tích thị trường thôi, thề đấy)",
+      "2": "Báo khi Apple lại hỏng cái gì đó",
+      "3": "Tìm tweet khi Elon Musk cần đi ngủ",
+      "4": "Theo dõi khi dev bỏ project vì tức giận",
+      "5": "Bắt crypto bro dự đoán Bitcoin lên một triệu (lại nữa)",
+      "6": "Theo dõi công ty AI giả vờ không chỉ là if-else",
+      "custom": "Có ý tưởng điên không? Chúng tôi đang lắng nghe (AI của chúng tôi cũng cần giải trí)"
+    }
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "questions": {
+      "free": {
+        "q": "Có miễn phí không?",
+        "a": "Có! Nhưng chúng tôi muốn kiếm tiền"
+      },
+      "subscription": {
+        "q": "Premium có gì?",
+        "a": "Những thứ hay: AI thông minh và nhanh hơn (như giáo sư), giới hạn mở rộng, tìm kiếm internet theo yêu cầu"
+      },
+      "streams": {
+        "q": "Theo dõi được nhiều chủ đề khác nhau không?",
+        "a": "Được chứ! Tạo luồng khác nhau cho chủ đề khác nhau. Như rối loạn đa nhân cách, nhưng cho tin tức."
+      },
+      "customization": {
+        "q": "Có thể tùy chỉnh không?",
+        "a": "Quá được! Chọn giữa 'dài quá không đọc' và 'kể hết mọi thứ, kể cả màu tất họ mang'."
+      },
+      "time": {
+        "q": "Khi nào nhận cập nhật?",
+        "a": "Bạn là sếp ở đây! Chọn: tức thì, theo yêu cầu, hoặc theo lịch."
+      },
+      "sources": {
+        "q": "Lấy thông tin từ đâu?",
+        "a": "Từ mọi nơi có thông tin công khai: trang web, RSS feeds, tin tức, Telegram, Reddit, GitHub - coi như chúng tôi là stalker internet hợp pháp!"
+      },
+      "language": {
+        "q": "Nội dung được giao bằng ngôn ngữ nào?",
+        "a": "BranFi tự động dịch mọi thứ sang ngôn ngữ hướng dẫn của bạn!"
+      }
+    }
+  },
+  "comparison": {
+    "title": "Miễn phí vs Premium",
+    "trial": "🎁 Dùng thử Premium 3 ngày miễn phí",
+    "features": {
+      "streams": {
+        "name": "Luồng",
+        "free": "1",
+        "premium": "20"
+      },
+      "sources": {
+        "name": "Nguồn",
+        "free": "5",
+        "premium": "100"
+      },
+      "rss": {
+        "name": "RSS",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "rsshub": {
+        "name": "RSSHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "github": {
+        "name": "GitHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "reddit": {
+        "name": "Reddit",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "twitter": {
+        "name": "Twitter",
+        "free": "—",
+        "premium": "Sắp có"
+      },
+      "analysis": {
+        "name": "AI",
+        "free": "Mô hình cục bộ",
+        "premium": "AI hàng đầu"
+      },
+      "price": {
+        "name": "Giá",
+        "free": "Miễn phí",
+        "premium": "$12"
+      }
+    }
+  },
+  "footer": {
+    "madeWith": "Làm với humor AI và",
+    "links": {
+      "telegram": "Bot của chúng tôi",
+      "github": "Mã nguồn",
+      "privacy": "Quyền riêng tư nghiêm túc",
+      "disclaimer": "Tuyên bố miễn trừ",
+      "terms": "Điều khoản",
+      "contact": "Liên hệ"
+    }
+  },
+  "seo": {
+    "defaultTitle": "BranFi - AI đọc giúp bạn",
+    "defaultDescription": "AI đọc nội dung và chỉ bạn điều quan trọng",
+    "defaultKeywords": "AI đọc, tin tức, lọc thông tin, bot telegram, trợ lý"
+  }
+} 

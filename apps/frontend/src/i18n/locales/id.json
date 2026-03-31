@@ -1,0 +1,341 @@
+{
+  "simpleMode": "Lebih sederhana",
+  "hero": {
+    "slogan": "Aliran informasi cerdas",
+    "subtitle": "Saring noise informasi dengan AI. BranFi mengumpulkan, menyaring dan menganalisis konten berdasarkan prompt kustom dan sumber yang dapat dikonfigurasi",
+    "cta": "Mulai di Telegram"
+  },
+  "testimonials": {
+    "title": "Apa kata pengguna",
+    "subtitle": "Bergabunglah dengan ribuan profesional yang mempercayai BranFi untuk kebutuhan informasi mereka",
+    "quote1": "BranFi telah sepenuhnya mengubah cara saya melacak tren pasar. Ringkasan bertenaga AI menghemat waktu saya berjam-jam setiap hari.",
+    "author1": "Alex Thompson",
+    "role1": "Pendiri Startup",
+    "quote2": "Sebagai jurnalis, saya perlu mengikuti berbagai cerita. BranFi membantu saya menangkap peristiwa penting sebelum menjadi mainstream.",
+    "author2": "Maria Rodriguez",
+    "role2": "Jurnalis Tech",
+    "quote3": "Kemungkinan kustomisasi sangat fantastis. Saya mendapatkan informasi yang tepat sesuai kebutuhan, dalam format yang saya inginkan, kapan saya membutuhkannya.",
+    "author3": "David Chen",
+    "role3": "Analis Investasi"
+  },
+  "howItWorks": {
+    "title": "Cara kerja",
+    "subtitle": "Tiga langkah sederhana untuk aliran informasi cerdas",
+    "steps": {
+      "1": "Berikan instruksi",
+      "2": "Konfigurasikan sumber konten",
+      "3": "Dapatkan informasi dalam format yang Anda butuhkan"
+    },
+    "descriptions": {
+      "1": "Cukup beritahu bot informasi apa yang ingin Anda lacak dan dalam format apa menerimanya. Gunakan bahasa alami, seperti menjelaskan kepada teman",
+      "2": "BranFi akan secara otomatis menyarankan rekomendasi sumber (RSS feed, reddit, github, channel telegram), atau Anda dapat menambahkan sumber secara manual",
+      "3": "Terima alert saat dibutuhkan atau digest terjadwal. Pilih format dan jadwal update Anda"
+    }
+  },
+  "examples": {
+    "title": "Contoh",
+    "prompts": {
+      "1": "Lacak startup teknologi baru dan ide inovatif",
+      "2": "Monitor berita, artikel dan post yang menyebutkan [Nama Perusahaan]",
+      "3": "Kumpulkan top-10 post Reddit paling populer dari thread tersebut dalam 24 jam terakhir",
+      "4": "Kirim repository AI trending baru di GitHub",
+      "5": "Lacak penyebutan pertama kerentanan kritis pada produk Apple",
+      "6": "Berikan review sarkastik harian dari post channel Telegram yang dikonfigurasi dengan komentar jenaka dan analisis",
+      "custom": "Dan skenario lain yang bisa Anda pikirkan..."
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "questions": {
+      "free": {
+        "q": "Apakah BranFi gratis?",
+        "a": "Ya, BranFi menawarkan paket gratis menggunakan model open-source. Meskipun kualitasnya mungkin sedikit lebih rendah dibanding premium, tetap memberikan penyaringan dan ringkasan informasi yang efektif."
+      },
+      "subscription": {
+        "q": "Apa yang termasuk dalam berlangganan premium?",
+        "a": "Berlangganan premium menggunakan model AI canggih untuk ringkasan dan analisis berkualitas lebih baik. Juga termasuk fitur tambahan seperti update lebih sering, pemrosesan prioritas, akses ke sumber informasi premium dan batas lebih tinggi + pencarian berita internet sesuai permintaan melalui Open AI."
+      },
+      "streams": {
+        "q": "Apakah BranFi mendukung multiple stream?",
+        "a": "Ya, Anda bisa membuat multiple stream info dan mengorganisirnya ke dalam folder."
+      },
+      "customization": {
+        "q": "Seberapa dapat dikustomisasi ringkasannya?",
+        "a": "Ringkasan sepenuhnya dapat dikustomisasi melalui prompt Anda sendiri. Anda bisa menentukan persis bagaimana Anda ingin informasi diproses, dianalisis dan disajikan. Ini termasuk format, level detail, area fokus dan nada (dari netral dan analitis hingga lebih conversational atau bahkan humoris). Anda juga bisa menetapkan persyaratan analisis spesifik dan menyesuaikan gaya penulisan sesuai preferensi Anda."
+      },
+      "time": {
+        "q": "Bisakah saya mengubah waktu menerima update?",
+        "a": "Ya, BranFi menawarkan mode pengiriman yang fleksibel: ASAP (dapatkan update segera setelah muncul), sesuai permintaan (minta update saat dibutuhkan), atau terjadwal (terima digest harian atau mingguan di waktu yang nyaman untuk Anda)."
+      },
+      "sources": {
+        "q": "Sumber apa saja yang bisa diparsing BranFi?",
+        "a": "BranFi bisa memproses konten dari berbagai sumber: website apapun dengan RSS feed + semua yang didukung oleh RSSHub, channel Telegram, Reddit, GitHub, Twitter (direncanakan). Untuk mengatur sumber, cukup kirim link website, BranFi akan otomatis menemukan RSS feed atau link RSSHub"
+      },
+      "language": {
+        "q": "Dalam bahasa apa konten dikirim?",
+        "a": "BranFi secara otomatis menerjemahkan semua konten ke bahasa yang Anda gunakan untuk menulis instruksi"
+      }
+    }
+  },
+  "comparison": {
+    "title": "Gratis vs Premium",
+    "trial": "🎁 Dapatkan 3 hari fitur premium gratis",
+    "features": {
+      "streams": {
+        "name": "Jumlah stream",
+        "free": "1",
+        "premium": "20"
+      },
+      "sources": {
+        "name": "Jumlah sumber",
+        "free": "5",
+        "premium": "100"
+      },
+      "rss": {
+        "name": "RSS",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "rsshub": {
+        "name": "RSSHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "github": {
+        "name": "GitHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "reddit": {
+        "name": "Reddit",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "twitter": {
+        "name": "Twitter",
+        "free": "—",
+        "premium": "segera"
+      },
+      "analysis": {
+        "name": "AI",
+        "free": "model gratis",
+        "premium": "GPT-4o"
+      },
+      "web_search": {
+        "name": "Pencarian web arbitrer",
+        "free": "—",
+        "premium": "✅"
+      },
+      "price": {
+        "name": "Harga bulanan",
+        "free": "Gratis",
+        "premium": "$12"
+      }
+    }
+  },
+  "footer": {
+    "madeWith": "Dibuat dengan",
+    "links": {
+      "telegram": "Bot Telegram",
+      "github": "GitHub",
+      "privacy": "Kebijakan Privasi",
+      "disclaimer": "Disclaimer",
+      "terms": "Syarat Penggunaan",
+      "contact": "Kontak"
+    }
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "sections": {
+      "introduction": {
+        "title": "Pendahuluan",
+        "content": "Kebijakan Privasi ini menjelaskan bagaimana BranFi ('kami', 'kita', 'milik kami') mengumpulkan, menggunakan dan melindungi informasi Anda saat menggunakan layanan kami. Kami berkomitmen untuk memastikan privasi Anda dan melindungi data Anda sesuai dengan General Data Protection Regulation (GDPR) dan hukum perlindungan data yang berlaku lainnya."
+      },
+      "definitions": {
+        "title": "Definisi Kunci",
+        "content": "Untuk membantu Anda memahami kebijakan ini dengan lebih baik, berikut adalah istilah utama yang kami gunakan:",
+        "list": [
+          "Data Pribadi: ID Telegram Anda, yang merupakan satu-satunya identitas pribadi yang kami kumpulkan",
+          "Aliran Informasi: Instruksi yang disesuaikan untuk menyaring informasi",
+          "Pemrosesan: Bagaimana kami menangani dan mengorganisir data Anda",
+          "Kontroler: BranFi, sebagai organisasi yang menentukan bagaimana data Anda diproses",
+          "Prosesor: Layanan pihak ketiga yang kami gunakan untuk menyediakan layanan kami"
+        ]
+      },
+      "dataCollection": {
+        "title": "Data yang Kami Kumpulkan",
+        "content": "Kami mengikuti pendekatan minimalis dalam pengumpulan data. Satu-satunya data pribadi yang kami kumpulkan adalah ID Telegram Anda, yang diperlukan untuk menyediakan layanan kami. Kami juga menyimpan instruksi aliran informasi Anda, tetapi tidak terkait dengan informasi pribadi apa pun selain ID Telegram Anda."
+      },
+      "legalBasis": {
+        "title": "Dasar Hukum untuk Pemrosesan",
+        "content": "Kami memproses data Anda berdasarkan dasar hukum berikut yang didefinisikan oleh GDPR:",
+        "list": [
+          "Pelaksanaan Kontrak: Untuk menyediakan layanan aliran informasi kepada Anda",
+          "Kepentingan Sah: Untuk meningkatkan dan mempertahankan layanan kami",
+          "Persetujuan: Ketika Anda secara eksplisit setuju dengan aktivitas pemrosesan tertentu",
+          "Kewajiban Hukum: Untuk mematuhi hukum dan peraturan yang berlaku"
+        ]
+      },
+      "dataUsage": {
+        "title": "Bagaimana Kami Menggunakan Data Anda",
+        "content": "Data Anda digunakan secara eksklusif untuk:",
+        "list": [
+          "Menyediakan aliran informasi yang dipersonalisasi",
+          "Mempertahankan dan meningkatkan layanan kami",
+          "Mengkomunikasikan pembaruan layanan",
+          "Menanggapi permintaan dukungan Anda",
+          "Memastikan keamanan layanan dan mencegah penyalahgunaan"
+        ]
+      },
+      "dataRetention": {
+        "title": "Penyimpanan Data",
+        "content": "Kami menyimpan data Anda hanya selama diperlukan untuk menyediakan layanan kami. Anda dapat menghapus data Anda kapan saja melalui bot Telegram kami. Ketika Anda menghapus akun, semua data terkait akan sepenuhnya dihapus dari sistem kami dalam 30 hari."
+      },
+      "dataSharing": {
+        "title": "Pembagian Data dan Pihak Ketiga",
+        "content": "Kami tidak menjual, memperdagangkan, atau menyewakan data pribadi Anda kepada pihak ketiga. Kami dapat membagikan data Anda dengan penyedia layanan terpercaya yang membantu kami mengoperasikan layanan kami, tetapi mereka berkewajiban untuk menjaga informasi Anda tetap rahasia dan aman."
+      },
+      "userRights": {
+        "title": "Hak GDPR Anda",
+        "content": "Sebagai pengguna, Anda memiliki hak-hak berikut:",
+        "list": [
+          "Hak untuk mengakses data pribadi Anda",
+          "Hak untuk memperbaiki data yang tidak akurat",
+          "Hak untuk penghapusan ('hak untuk dilupakan')",
+          "Hak untuk membatasi pemrosesan",
+          "Hak untuk portabilitas data",
+          "Hak untuk menolak pemrosesan",
+          "Hak untuk menarik persetujuan"
+        ]
+      },
+      "dataProtection": {
+        "title": "Langkah-langkah Perlindungan Data",
+        "content": "Kami menerapkan langkah-langkah teknis dan organisasional yang tepat untuk memastikan tingkat keamanan yang sesuai dengan risiko, termasuk enkripsi, kontrol akses, dan penilaian keamanan secara berkala."
+      },
+      "cookies": {
+        "title": "Cookie dan Pelacakan",
+        "content": "Website kami tidak menggunakan cookie atau alat pelacakan apa pun. Kami memprioritaskan privasi Anda dan meminimalkan pengumpulan data. Interface bot Telegram, yang merupakan platform layanan utama kami, beroperasi secara independen dari cookie browser atau mekanisme pelacakan."
+      },
+      "updates": {
+        "title": "Pembaruan Kebijakan Privasi",
+        "content": "Kami dapat memperbarui kebijakan privasi ini dari waktu ke waktu. Setiap perubahan akan tercermin di halaman ini dan, jika substansial, akan dikomunikasikan melalui bot Telegram kami. Kami merekomendasikan untuk meninjau kebijakan ini secara berkala."
+      },
+      "contact": {
+        "title": "Hubungi Kami",
+        "content": "Untuk pertanyaan apa pun tentang kebijakan privasi ini atau untuk melaksanakan hak Anda, silakan hubungi kami di support@branfi.com atau melalui bot Telegram kami. Anda juga memiliki hak untuk mengajukan keluhan kepada otoritas perlindungan data setempat."
+      }
+    }
+  },
+  "terms": {
+    "title": "Syarat Penggunaan",
+    "sections": {
+      "introduction": {
+        "title": "Pendahuluan",
+        "content": "Syarat Penggunaan ('Syarat') ini mengatur akses dan penggunaan Anda terhadap layanan BranFi. Dengan menggunakan layanan kami, Anda setuju untuk mematuhi Syarat ini. Jika Anda tidak setuju dengan bagian mana pun dari Syarat ini, Anda tidak dapat mengakses layanan kami."
+      },
+      "definitions": {
+        "title": "Definisi",
+        "content": "Untuk membantu Anda memahami Syarat ini, berikut adalah definisi kunci:",
+        "list": [
+          "Layanan: Platform BranFi untuk streaming dan penyaringan informasi",
+          "Pengguna: Setiap orang yang mengakses atau menggunakan Layanan kami",
+          "Konten: Informasi yang dikumpulkan dan diproses melalui Layanan kami",
+          "Aliran Informasi: Filter informasi yang dapat disesuaikan yang dibuat oleh Pengguna",
+          "Platform: Bot Telegram dan antarmuka web terkait"
+        ]
+      },
+      "serviceDescription": {
+        "title": "Deskripsi Layanan",
+        "content": "BranFi menyediakan layanan bertenaga AI yang mengumpulkan dan menyaring konten dari berbagai sumber publik untuk membuat aliran informasi yang dipersonalisasi. Layanan beroperasi melalui antarmuka bot Telegram dan dapat mencakup fitur web tambahan."
+      },
+      "userObligations": {
+        "title": "Kewajiban Pengguna",
+        "content": "Sebagai pengguna layanan kami, Anda setuju untuk:",
+        "list": [
+          "Memberikan informasi yang akurat saat menggunakan layanan",
+          "Menggunakan layanan hanya untuk tujuan yang sah",
+          "Tidak mencoba menghindari batasan layanan apa pun",
+          "Tidak menggunakan layanan untuk melacak atau memantau individu",
+          "Tidak menggunakan layanan untuk menyebarkan misinformasi",
+          "Menghormati hak kekayaan intelektual orang lain",
+          "Tidak mencoba melakukan reverse engineering atau memodifikasi layanan"
+        ]
+      },
+      "intellectualProperty": {
+        "title": "Hak Kekayaan Intelektual",
+        "content": "Layanan, termasuk konten asli, fitur, dan fungsionalitasnya, dimiliki oleh BranFi dan dilindungi oleh hukum hak cipta internasional, merek dagang, paten, rahasia dagang, dan hukum kekayaan intelektual lainnya."
+      },
+      "limitations": {
+        "title": "Keterbatasan Layanan",
+        "content": "Harap perhatikan keterbatasan berikut:",
+        "list": [
+          "Layanan hanya menyediakan informasi dari sumber publik",
+          "Kami tidak dapat menjamin keakuratan informasi yang dikumpulkan",
+          "Ketersediaan layanan dapat bervariasi dan tidak dijamin",
+          "Kami berhak untuk memodifikasi atau menghentikan fitur",
+          "Akses ke fitur tertentu mungkin dibatasi atau memerlukan pembayaran"
+        ]
+      },
+      "termination": {
+        "title": "Penghentian Akses",
+        "content": "Kami berhak untuk segera menghentikan atau menangguhkan akses ke layanan kami tanpa pemberitahuan sebelumnya atau tanggung jawab untuk alasan apa pun, termasuk pelanggaran Syarat. Setelah penghentian, hak Anda untuk menggunakan layanan segera berakhir."
+      },
+      "liability": {
+        "title": "Pembatasan Tanggung Jawab",
+        "content": "BranFi tidak bertanggung jawab atas kerusakan tidak langsung, insidental, khusus, konsekuensial, atau punitif yang timbul dari penggunaan atau ketidakmampuan untuk menggunakan layanan."
+      },
+      "changes": {
+        "title": "Perubahan Syarat",
+        "content": "Kami berhak untuk memodifikasi Syarat ini kapan saja. Kami akan memberi tahu pengguna tentang perubahan substansial melalui bot Telegram kami. Penggunaan layanan yang berkelanjutan setelah perubahan tersebut merupakan penerimaan terhadap Syarat yang diperbarui."
+      },
+      "governingLaw": {
+        "title": "Hukum yang Berlaku",
+        "content": "Syarat ini akan diatur oleh dan ditafsirkan sesuai dengan hukum yurisdiksi tempat BranFi beroperasi, tanpa memperhatikan ketentuan konflik hukumnya."
+      },
+      "contact": {
+        "title": "Informasi Kontak",
+        "content": "Untuk pertanyaan apa pun tentang Syarat Penggunaan ini, silakan hubungi kami di support@branfi.com atau melalui bot Telegram kami."
+      }
+    }
+  },
+  "disclaimer": {
+    "title": "Disclaimer",
+    "sections": {
+      "contentAggregation": {
+        "title": "Agregasi Konten",
+        "content": "BranFi mengagregasi konten pihak ketiga dari berbagai sumber, termasuk situs berita, forum, media sosial, dan RSS feed. Kami tidak membuat, memodifikasi, atau memverifikasi keakuratan konten ini."
+      },
+      "noControl": {
+        "title": "Tidak Ada Kontrol atas Konten",
+        "content": "Kami tidak mengontrol dan tidak memberikan jaminan mengenai keakuratan, kelengkapan, atau keandalan konten apa pun yang diagregasi melalui layanan kami. Pengguna harus menggunakan penilaian mereka sendiri saat mengonsumsi dan bertindak berdasarkan informasi yang diperoleh melalui BranFi."
+      },
+      "limitations": {
+        "title": "Keterbatasan Layanan",
+        "content": "Layanan ini dimaksudkan hanya untuk tujuan informasi. Layanan tidak boleh digunakan untuk:",
+        "list": [
+          "Melacak atau memantau individu",
+          "Melakukan kegiatan ilegal",
+          "Menyebarkan misinformasi",
+          "Tujuan apa pun yang melanggar hukum atau peraturan yang berlaku"
+        ]
+      },
+      "noLiability": {
+        "title": "Tidak Ada Tanggung Jawab",
+        "content": "BranFi dan timnya tidak bertanggung jawab atas kerusakan atau kerugian apa pun yang diakibatkan oleh penggunaan layanan kami atau ketergantungan pada informasi yang diperoleh melaluinya. Pengguna mengakses dan menggunakan layanan dengan risiko mereka sendiri."
+      },
+      "changes": {
+        "title": "Perubahan pada Layanan",
+        "content": "Kami berhak untuk memodifikasi, menangguhkan, atau menghentikan bagian mana pun dari layanan kapan saja tanpa pemberitahuan sebelumnya. Kami tidak bertanggung jawab atas modifikasi, penundaan, atau penghentian layanan apa pun."
+      },
+      "contact": {
+        "title": "Kontak",
+        "content": "Jika Anda memiliki pertanyaan tentang konten yang diagregasi melalui layanan kami atau tentang disclaimer ini, silakan hubungi kami melalui bot Telegram kami."
+      }
+    }
+  },
+  "seo": {
+    "defaultTitle": "Aliran Informasi Bertenaga AI",
+    "defaultDescription": "Saring noise informasi dengan aliran bertenaga AI yang disesuaikan dengan minat Anda. Dapatkan wawasan yang dipersonalisasi dari berbagai sumber dalam satu tempat.",
+    "defaultKeywords": "aliran informasi AI, berita yang dipersonalisasi, penyaringan informasi, bot telegram, agregator berita, feed berita pribadi"
+  }
+} 

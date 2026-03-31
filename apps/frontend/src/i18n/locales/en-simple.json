@@ -1,0 +1,147 @@
+{
+  "simpleMode": "Simpler",
+  "hero": {
+    "slogan": "AI reads for you",
+    "subtitle": "Smart information streams from the internet and monitoring",
+    "cta": "Start on Telegram"
+  },
+  "testimonials": {
+    "title": "Reviews",
+    "subtitle": "People who save time with BranFi",
+    "quote1": "No more unread bookmarks. BranFi reads, I learn.",
+    "author1": "Alex T.",
+    "role1": "User",
+    "quote2": "Helps me stay informed without reading everything",
+    "author2": "Maria R.",
+    "role2": "Manager",
+    "quote3": "Like having a personal assistant reading everything for you",
+    "author3": "Dmitry K.",
+    "role3": "Entrepreneur"
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "Three steps",
+    "steps": {
+      "1": "Tell us what interests you",
+      "2": "Choose sources",
+      "3": "Get content and alerts"
+    },
+    "descriptions": {
+      "1": "Give instructions to the AI",
+      "2": "We'll suggest recommendations, but you're free to add whatever you want",
+      "3": "Configure modes: on-demand, alerts, scheduled"
+    }
+  },
+  "examples": {
+    "title": "What BranFi can do",
+    "prompts": {
+      "1": "Track my ex's startup (purely for market analysis, of course)",
+      "2": "Notify when Apple breaks something again",
+      "3": "Find tweets where Elon Musk needs to sleep",
+      "4": "Track when developers rage-quit projects",
+      "5": "Catch crypto bros predicting Bitcoin to a million (again)",
+      "6": "Follow AI companies pretending they're not just if-else",
+      "custom": "Got crazy ideas? We're listening (our AI needs entertainment too)"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "questions": {
+      "free": {
+        "q": "Is it free?",
+        "a": "Yes! But we want to make money"
+      },
+      "subscription": {
+        "q": "What's in premium?",
+        "a": "Cool stuff: smarter and faster AI (like a professor), expanded limits, internet search on demand"
+      },
+      "streams": {
+        "q": "Can I follow different topics?",
+        "a": "Of course! Create different streams for different topics. Like multiple personality disorder, but for news."
+      },
+      "customization": {
+        "q": "Can I customize it?",
+        "a": "Hell yes! Choose between 'too long, didn't read' and 'tell me everything, even what color socks they wore'."
+      },
+      "time": {
+        "q": "When do updates come?",
+        "a": "You're the boss here! Choose: instantly, on demand, or scheduled."
+      },
+      "sources": {
+        "q": "Where does the info come from?",
+        "a": "From everywhere with public info: websites, RSS feeds, news, Telegram, Reddit, GitHub - basically, we're like legal internet stalkers!"
+      },
+      "language": {
+        "q": "What language is the content delivered in?",
+        "a": "BranFi automatically translates everything to the language of your instructions!"
+      }
+    }
+  },
+  "comparison": {
+    "title": "Pricing",
+    "trial": "🎁 Get 3 days of premium features for free",
+    "features": {
+      "streams": {
+        "name": "Streams",
+        "free": "1",
+        "premium": "20"
+      },
+      "sources": {
+        "name": "Sources",
+        "free": "5",
+        "premium": "100"
+      },
+      "rss": {
+        "name": "RSS",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "rsshub": {
+        "name": "RSSHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "github": {
+        "name": "GitHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "reddit": {
+        "name": "Reddit",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "twitter": {
+        "name": "Twitter",
+        "free": "—",
+        "premium": "Soon"
+      },
+      "analysis": {
+        "name": "AI",
+        "free": "Local model",
+        "premium": "Top AI"
+      },
+      "price": {
+        "name": "Price",
+        "free": "Free",
+        "premium": "$12"
+      }
+    }
+  },
+  "footer": {
+    "madeWith": "Made with AI humor and",
+    "links": {
+      "telegram": "Our bot",
+      "github": "Code",
+      "privacy": "Serious privacy stuff",
+      "disclaimer": "Legal stuff",
+      "terms": "Terms",
+      "contact": "Contact"
+    }
+  },
+  "seo": {
+    "defaultTitle": "BranFi - AI reads for you",
+    "defaultDescription": "AI reads content and shows you what matters",
+    "defaultKeywords": "AI reader, news, info filter, telegram bot, assistant"
+  }
+}

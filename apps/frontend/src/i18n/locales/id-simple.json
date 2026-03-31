@@ -1,0 +1,147 @@
+{
+  "simpleMode": "Lebih sederhana",
+  "hero": {
+    "slogan": "AI baca buat kamu",
+    "subtitle": "Stream info pintar dari internet dan monitoring",
+    "cta": "Mulai di Telegram"
+  },
+  "testimonials": {
+    "title": "Review",
+    "subtitle": "Orang yang hemat waktu pakai BranFi",
+    "quote1": "Gak ada lagi bookmark yang nganggur. BranFi yang baca, aku yang belajar.",
+    "author1": "Alex T.",
+    "role1": "User",
+    "quote2": "Bantu aku update tanpa baca semuanya",
+    "author2": "Maya R.",
+    "role2": "Manager",
+    "quote3": "Kayak punya asisten pribadi yang bacain semua buat kamu",
+    "author3": "Dmitri K.",
+    "role3": "Pengusaha"
+  },
+  "howItWorks": {
+    "title": "Cara kerja",
+    "subtitle": "Tiga langkah",
+    "steps": {
+      "1": "Kasih tau apa yang menarik buat kamu",
+      "2": "Pilih sumbernya",
+      "3": "Terima konten dan alert"
+    },
+    "descriptions": {
+      "1": "Kasih instruksi ke AI",
+      "2": "Kita kasih rekomendasi, tapi kamu bebas tambahin apa aja",
+      "3": "Atur mode: sesuai permintaan, alert, terjadwal"
+    }
+  },
+  "examples": {
+    "title": "BranFi bisa apa",
+    "prompts": {
+      "1": "Pantau startup mantan (murni buat analisis pasar, sumpah)",
+      "2": "Kasih tau kalo Apple rusak lagi",
+      "3": "Cari tweet Elon Musk yang butuh tidur",
+      "4": "Pantau developer yang rage quit dari project",
+      "5": "Tangkep crypto bros yang ramal Bitcoin sejuta (lagi)",
+      "6": "Ikutin perusahaan AI yang pura-pura bukan cuma if-else",
+      "custom": "Punya ide gila? Cerita dong (AI kita juga butuh hiburan)"
+    }
+  },
+  "faq": {
+    "title": "Pertanyaan Sering Ditanyakan",
+    "questions": {
+      "free": {
+        "q": "Gratis gak?",
+        "a": "Iya! Tapi kita mau cari duit"
+      },
+      "subscription": {
+        "q": "Premium dapet apa?",
+        "a": "Yang keren: AI lebih pinter dan cepet (kayak profesor), batas diperluas, pencarian internet sesuai permintaan"
+      },
+      "streams": {
+        "q": "Bisa ikutin topik yang beda-beda?",
+        "a": "Bisa dong! Bikin stream beda buat topik beda. Kayak gangguan kepribadian ganda, tapi buat berita."
+      },
+      "customization": {
+        "q": "Bisa dikustomisasi?",
+        "a": "Banget! Pilih antara 'kepanjangan gak baca' sama 'ceritain semua, bahkan warna kaos kakinya'."
+      },
+      "time": {
+        "q": "Kapan dapet updatenya?",
+        "a": "Kamu yang boss di sini! Pilih: instan, sesuai permintaan, atau terjadwal."
+      },
+      "sources": {
+        "q": "Info dari mana?",
+        "a": "Dari mana aja yang ada info publik: website, RSS feed, berita, Telegram, Reddit, GitHub - intinya kita stalker internet yang legal!"
+      },
+      "language": {
+        "q": "Konten dikirim dalam bahasa apa?",
+        "a": "BranFi otomatis nerjemahin semua ke bahasa instruksi kamu!"
+      }
+    }
+  },
+  "comparison": {
+    "title": "Gratis vs Premium",
+    "trial": "🎁 Dapet 3 hari fitur premium gratis",
+    "features": {
+      "streams": {
+        "name": "Stream",
+        "free": "1",
+        "premium": "20"
+      },
+      "sources": {
+        "name": "Sumber",
+        "free": "5",
+        "premium": "100"
+      },
+      "rss": {
+        "name": "RSS",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "rsshub": {
+        "name": "RSSHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "github": {
+        "name": "GitHub",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "reddit": {
+        "name": "Reddit",
+        "free": "✅",
+        "premium": "✅"
+      },
+      "twitter": {
+        "name": "Twitter",
+        "free": "—",
+        "premium": "Segera"
+      },
+      "analysis": {
+        "name": "AI",
+        "free": "Model lokal",
+        "premium": "AI top"
+      },
+      "price": {
+        "name": "Harga",
+        "free": "Gratis",
+        "premium": "$12"
+      }
+    }
+  },
+  "footer": {
+    "madeWith": "Dibuat pake humor AI dan",
+    "links": {
+      "telegram": "Bot kita",
+      "github": "Kode",
+      "privacy": "Privasi serius",
+      "disclaimer": "Legal stuff",
+      "terms": "Syarat",
+      "contact": "Kontak"
+    }
+  },
+  "seo": {
+    "defaultTitle": "BranFi - AI baca buat kamu",
+    "defaultDescription": "AI baca konten dan kasih tau yang penting",
+    "defaultKeywords": "AI reader, berita, filter info, bot telegram, asisten"
+  }
+} 

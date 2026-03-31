@@ -1,0 +1,32 @@
+# Node
+node_modules/
+.pnpm/
+npm-debug.log*
+
+# Turborepo cache
+.turbo/
+
+# Env files
+.env
+.env.local
+.env.*
+!.env.example
+!.env.*.example
+
+# Local debug dumps
+debug.json
+
+# Output folders
+apps/**/dist/
+apps/**/build/
+apps/**/.next/
+apps/**/.turbo/
+
+# Logs
+**/logs/
+**/*.log
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/

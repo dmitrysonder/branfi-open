@@ -1,0 +1,98 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: branfi-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "${POSTGRES_PORT}:${POSTGRES_PORT}"
+    volumes:
+      - branfi_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:8-alpine
+    container_name: branfi-redis
+    restart: unless-stopped
+    ports:
+      - "${REDIS_PORT}:${REDIS_PORT}"
+    volumes:
+      - branfi_redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "--raw", "incr", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  rsshub:
+    image: diygod/rsshub
+    container_name: branfi-rsshub
+    restart: unless-stopped
+    environment:
+      CACHE_TYPE: redis
+      REDIS_URL: redis://redis:${REDIS_PORT}/0
+      PUPPETEER_WS_ENDPOINT: "ws://browserless:3000"
+      GITHUB_ACCESS_TOKEN: ${GITHUB_ACCESS_TOKEN}
+      TWITTER_AUTH_TOKEN: ${TWITTER_AUTH_TOKEN}
+    ports:
+      - "${RSSHUB_PORT}:${RSSHUB_PORT}"
+    depends_on:
+      - redis
+
+  #ollama:
+  #  build:
+  #    context: .
+  #    dockerfile: Dockerfile.ollama
+  #  container_name: branfi-ollama
+  #  restart: unless-stopped
+  #  environment:
+  #    OLLAMA_NUM_PARALLEL: 4
+  #  ports:
+  #    - "11434:11434" # Expose Ollama API
+  #  volumes:
+  #    - branfi_ollama_data:/root/.ollama
+
+  netdata:
+    image: netdata/netdata:latest
+    container_name: branfi-netdata
+    restart: unless-stopped
+    cap_add:
+      - SYS_PTRACE
+    security_opt:
+      - apparmor:unconfined
+    ports:
+      - "19999:19999"
+    volumes:
+      - netdata_config:/etc/netdata
+      - netdata_lib:/var/lib/netdata
+      - netdata_cache:/var/cache/netdata
+      - /etc/passwd:/host/etc/passwd:ro
+      - /etc/group:/host/etc/group:ro
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+      - /etc/os-release:/host/etc/os-release:ro
+
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    container_name: branfi-uptime-kuma
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    volumes:
+      - uptime_kuma_data:/app/data
+
+volumes:
+  branfi_pg_data:
+  branfi_redis_data:
+  branfi_ollama_data:
+  netdata_config:
+  netdata_lib:
+  netdata_cache:
+  uptime_kuma_data:
